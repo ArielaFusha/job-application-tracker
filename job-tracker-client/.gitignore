@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Node (for Client)
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
